@@ -1,0 +1,1 @@
+'10. Encontre todos os números primos entre 2 e 20.000.'
